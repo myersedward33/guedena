@@ -22,7 +22,6 @@ The game is at `https://myersedward33.github.io/guedena/`. You can also download
 |---|---|
 | `index.html` | The whole game, its rules and references in one file (fonts included). |
 | `tex/` | Hand-drawn textures and icons by Gwendolyn Lawrence. |
-| `.nojekyll` | Tells GitHub Pages to serve the files as they are. |
 | `LICENSE` | MIT License for the game code and text. |
 | `FONTS-LICENSE.md` | Licences for the embedded typefaces. |
 
