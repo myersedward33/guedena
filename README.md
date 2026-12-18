@@ -14,7 +14,7 @@ The game is at `https://myersedward33.github.io/guedena/`. You can also download
 
 - **Play vs bots:** you against 1–3 computer kings (Easy, Normal, Hard).
 - **Pass and play:** 2–4 people sharing one screen, with bots in empty seats.
-- **Play online:** Not functional inside GitHub repository.
+- **Play online:** not functional inside GitHub repository.
 
 ## What is in this repository
 
