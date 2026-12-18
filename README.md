@@ -4,7 +4,7 @@
 
 A final project for NES 217: From Ur to Catan, by Edward Myers & Gwendolyn Lawrence.
 
-Gu’edena is a *Catan*-like strategy game for 1–4 players set in Early Dynastic Sumer (about 2500–2400 BCE). Four rulers, Enmetena of Lagash, Il of Umma, Puabi of Ur and Lugal-kinesh-dudu of Uruk, march two armies across a board of octagons and squares, set boundary stones on the land, learn arts in the outer cities, swear brotherhood pacts or break them, and race to become *lugal*. Its pieces--knucklebones, battless, and storm come from the *Royal Game of Ur* and its Babylonian rule tablet.
+Gu’edena is a *Catan*-like strategy game for 1–4 players set in Early Dynastic Sumer (about 2500–2400 BCE). Four rulers, Enmetena of Lagash, Il of Umma, Puabi of Ur and Lugal-kinesh-dudu of Uruk, march two armies across a board of octagons and squares, set boundary stones on the land, learn arts in the outer cities, swear brotherhood pacts or break them, and race to become *lugal*. Its pieces--knucklebones, battles, and storm--come from the *Royal Game of Ur* and its Babylonian rule tablet.
 
 Hover over anything on the board to see what it does and visit the "How to Play" page for the full rules.
 
